@@ -6,7 +6,7 @@
   padding: 0;
 }
 
-/* ── Theme Tokens (Dark default = VitePress / FMHY palette) ─────── */
+/* ── Theme Tokens ─────── */
 :root {
   --bg:           #1b1b1f;
   --bg-alt:       #161618;
