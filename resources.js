@@ -1,34 +1,3 @@
-/*
-  MTB RESOURCES — Edit this file to add, update, or remove items.
-
-  Item fields:
-    title       (required) Name shown on the site
-    desc        (optional) Short summary shown on the main list
-    details     (optional) Longer description shown on the item details page
-    features    (optional) Array of bullet points shown on the details page
-    category    (optional) Group name shown in sidebar and filters (defaults to "General")
-    tags        (optional) Array of short labels, e.g. ["Excel", "BS/AD"]
-    downloadUrl (required) Direct link (or "" / "#" for Coming soon)
-    previewUrl  (optional) Preview / source link (leave "" to hide button)
-    date        (optional) "YYYY-MM-DD" for sorting by Newest / Oldest
-    featured    (optional) true = starred and shown first under Featured sort
-    slug        (optional) Custom URL ID for details.html?id=... (auto-generated from title if omitted)
-
-  Example item to copy:
-  {
-    title: "Tool Name",
-    desc: "Short summary shown on the main page.",
-    details: "Full details shown on the next page before downloading.",
-    features: ["Key detail 1", "Key detail 2"],
-    category: "Category",
-    tags: ["Tag1", "Tag2"],
-    downloadUrl: "https://drive.mtb.com.np/example",
-    previewUrl: "",
-    date: "2026-11-25",
-    featured: false,
-  },
-*/
-
 window.MTB_SITE = {
   name: "mtb.com.np",
   title: "Resources",
@@ -119,3 +88,37 @@ window.MTB_RESOURCES = [
     featured: true,
   },
 ];
+
+
+
+
+/*
+  MTB RESOURCES.
+
+  Item fields:
+    title       (required) Name shown on the site
+    desc        (optional) Short summary shown on the main list
+    details     (optional) Longer description shown on the item details page
+    features    (optional) Array of bullet points shown on the details page
+    category    (optional) Group name shown in sidebar and filters (defaults to "General")
+    tags        (optional) Array of short labels, e.g. ["Excel", "BS/AD"]
+    downloadUrl (required) Direct link (or "" / "#" for Coming soon)
+    previewUrl  (optional) Preview / source link (leave "" to hide button)
+    date        (optional) "YYYY-MM-DD" for sorting by Newest / Oldest
+    featured    (optional) true = starred and shown first under Featured sort
+    slug        (optional) Custom URL ID for details.html?id=... (auto-generated from title if omitted)
+
+  Example item to copy:
+  {
+    title: "Tool Name",
+    desc: "Short summary shown on the main page.",
+    details: "Full details shown on the next page before downloading.",
+    features: ["Key detail 1", "Key detail 2"],
+    category: "Category",
+    tags: ["Tag1", "Tag2"],
+    downloadUrl: "https://drive.mtb.com.np/example",
+    previewUrl: "",
+    date: "2026-11-25",
+    featured: false,
+  },
+*/
