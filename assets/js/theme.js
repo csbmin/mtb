@@ -1,4 +1,4 @@
-/* Pre-paint theme loader (avoids FOUC without inline scripts under strict CSP) */
+/* Pre-paint theme loader */
 (function () {
   var allowed = { dark: true, black: true, light: true };
   try {
