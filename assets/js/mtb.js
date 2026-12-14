@@ -1,4 +1,4 @@
-/* mtb.js — Minimal FMHY-inspired resource directory & item details */
+/* mtb.js */
 (function () {
   "use strict";
 
